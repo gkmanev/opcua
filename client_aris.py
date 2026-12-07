@@ -263,14 +263,16 @@ class DataPublisher:
                             pass  
     
     async def send_warning_email(self):
-        await self.gmail_service.email_georgi(
-            subject="Warning Aris Error",
-            body_text="Aris Problem !!!!!!",
-        )
-        await self.gmail_service.email_rali(
-            subject="Warning Aris Error",
-            body_text="Aris Problem !!!!!!",
-        )
+        # Warning emails temporarily disabled. Uncomment to re-enable.
+        # await self.gmail_service.email_georgi(
+        #     subject="Warning Aris Error",
+        #     body_text="Aris Problem !!!!!!",
+        # )
+        # await self.gmail_service.email_rali(
+        #     subject="Warning Aris Error",
+        #     body_text="Aris Problem !!!!!!",
+        # )
+        pass
 
     async def check_forecast_file_number(self):
         current_file, leading_number = self.email_processor.get_current_file_in_use()
@@ -291,14 +293,15 @@ class DataPublisher:
             f"The leading number is {leading_number}, which is below {self.file_alert_threshold}."
         )
 
-        await self.gmail_service.email_georgi(
-            subject=subject,
-            body_text=body_text,
-        )
-        await self.gmail_service.email_rali(
-            subject=subject,
-            body_text=body_text,
-        )
+        # Warning emails temporarily disabled. Uncomment to re-enable.
+        # await self.gmail_service.email_georgi(
+        #     subject=subject,
+        #     body_text=body_text,
+        # )
+        # await self.gmail_service.email_rali(
+        #     subject=subject,
+        #     body_text=body_text,
+        # )
 
 
     

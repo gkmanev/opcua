@@ -184,14 +184,16 @@ class DataPublisher:
                             pass  
     
     async def send_warning_email(self):
-        await self.gmail_service.email_georgi(
-            subject="Warning Power Tourbine Error",
-            body_text="Power Tourbine Problem !!!!!!",
-        )
-        await self.gmail_service.email_rali(
-            subject="Warning Power Tourbine Error",
-            body_text="Power Tourbine Problem !!!!!!",
-        )
+        # Warning emails temporarily disabled. Uncomment to re-enable.
+        # await self.gmail_service.email_georgi(
+        #     subject="Warning Power Tourbine Error",
+        #     body_text="Power Tourbine Problem !!!!!!",
+        # )
+        # await self.gmail_service.email_rali(
+        #     subject="Warning Power Tourbine Error",
+        #     body_text="Power Tourbine Problem !!!!!!",
+        # )
+        pass
 
 
 
